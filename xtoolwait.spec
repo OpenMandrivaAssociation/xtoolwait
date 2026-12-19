@@ -1,7 +1,7 @@
 Summary:	A utility which aims to decrease X session startup time
 Name:		xtoolwait
 Version:	1.3
-Release:	16
+Release:	17
 License:	GPL
 Group:		System/Configuration/Other
 BuildRequires:	imake
@@ -23,7 +23,7 @@ X sessions.
 
 %prep
 %setup -q
-%patch0 -p1
+%patch 0 -p1
 
 %build
 xmkmf
